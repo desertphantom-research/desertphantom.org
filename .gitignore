@@ -1,0 +1,9 @@
+node_modules/
+dist/
+screenshots/
+.DS_Store
+*.log
+
+# Local-only working notes (never published)
+private/
+AGENTS.md

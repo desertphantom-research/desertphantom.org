@@ -1,0 +1,95 @@
+// Central site configuration and public-safe tier data for desertphantom.org
+export const SITE_CONFIG = {
+  orgName: 'Desert Phantom Research',
+  shortName: 'DESERT PHANTOM',
+  domain: 'desertphantom.org',
+  email: 'ceo@desertphantom.org',
+  tagline:
+    'Independent AI research building open-license small language models, native multimodal adapters, and reproducible long-context evaluation for local hardware.',
+  githubUrl: 'https://github.com/desertphantom-research',
+  orcidId: '0009-0007-1036-7219',
+  socials: {
+    youtube: '',
+    x: '',
+    hackerNews: '',
+    substack: '',
+    linkedin: '',
+  },
+  leader: {
+    name: 'Leonidas McMillan',
+    role: 'Founder & Principal Researcher',
+    bio: 'Leading independent research at Desert Phantom on compact language models, native multimodal adapters, quantization-resilient local serving, and reproducible evaluation.',
+  },
+};
+
+export const DEPLOYMENT_TIERS = [
+  {
+    id: 'ultra-edge',
+    index: 'TIER 01 / 03',
+    label: 'Ultra-Edge',
+    shortRange: '<50 MB to 4 GB',
+    headline: 'Sub-millisecond specialists and compact local models',
+    hardware: 'CPU, Laptop, Mobile & Edge Devices',
+    envelope: '<50 MB specialists · 2B to 4B compact LLMs',
+    context: '4K to 32K tokens',
+    modalities: 'Text, Vision, Audio, Structured I/O',
+    license: 'Apache-2.0 / MIT',
+    focus: 'Sub-50 MB routing, guardrails, multimodal embeddings, and reliable compact tool use.',
+    meters: {
+      footprint: 18,
+      latency: 94,
+      context: 34,
+    },
+    meterLabels: {
+      footprint: '<50 MB – 4 GB',
+      latency: 'Sub-ms to interactive',
+      context: 'Up to 32K',
+    },
+  },
+  {
+    id: 'consumer-gpu',
+    index: 'TIER 02 / 03',
+    label: 'Consumer GPU',
+    shortRange: '9B to 35B',
+    headline: 'Long-context reasoning on a single 24 GB workstation GPU',
+    hardware: 'Single 24 GB Consumer GPU / Local Workstation',
+    envelope: '9B to 35B Dense, Sparse MoE & Looped-Layer',
+    context: '64K to 200K tokens',
+    modalities: 'Text, Vision, Audio & Native Tool Use',
+    license: 'Apache-2.0 / MIT',
+    focus: 'FP4/INT4 quantized serving with bounded KV caches under vLLM, SGLang, and local engines.',
+    meters: {
+      footprint: 56,
+      latency: 76,
+      context: 92,
+    },
+    meterLabels: {
+      footprint: 'Single 24 GB VRAM',
+      latency: 'High-throughput decode',
+      context: '64K – 200K',
+    },
+  },
+  {
+    id: 'single-node-moe',
+    index: 'TIER 03 / 03',
+    label: 'Single-Node MoE',
+    shortRange: 'Open Flagship',
+    headline: 'Memory-tiered serving for open-weight Mixture-of-Experts',
+    hardware: 'Single-Node Multi-GPU & High-RAM Workstations',
+    envelope: 'Large Sparse MoE Open-Weight Models',
+    context: '64K to 200K tokens',
+    modalities: 'Reasoning, Code, Science & Agentic Workflows',
+    license: 'Apache-2.0 / MIT',
+    focus: 'Applied systems research in memory-tiered offloading and verifiable cold-reloadable serving.',
+    meters: {
+      footprint: 90,
+      latency: 62,
+      context: 96,
+    },
+    meterLabels: {
+      footprint: 'Single-node tiered RAM/VRAM',
+      latency: 'Sustained multi-stream',
+      context: '64K – 200K',
+    },
+  },
+];

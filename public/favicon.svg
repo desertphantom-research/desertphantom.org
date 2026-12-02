@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="14" fill="#16161a"/>
+  <!-- Outer copper horizon diamond -->
+  <polygon points="32,10 54,32 32,54 10,32" fill="none" stroke="#c97316" stroke-width="2.5"/>
+  <!-- Inner translucent alabaster prism -->
+  <polygon points="32,16 44,32 32,48 20,32" fill="#f7f2ea" fill-opacity="0.92"/>
+  <!-- Center copper core -->
+  <polygon points="32,23 38,32 32,41 26,32" fill="#c97316"/>
+</svg>

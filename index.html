@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Desert Phantom Research | Compact Language Models &amp; Local Serving</title>
+    <meta
+      name="description"
+      content="Desert Phantom Research is an independent AI research organization building open-license small language models, ultra-edge specialists, native multimodal adapters, and reproducible long-context evaluation."
+    />
+    <link rel="canonical" href="https://desertphantom.org/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="theme-color" content="#101518" />
+    <meta property="og:title" content="Desert Phantom Research" />
+    <meta
+      property="og:description"
+      content="Independent AI research advancing open-license small language models, native multimodal adapters, and verifiable long-context local serving."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://desertphantom.org/" />
+    <meta property="og:image" content="https://desertphantom.org/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Desert Phantom Research" />
+    <meta
+      name="twitter:description"
+      content="Independent AI research advancing open-license small language models, native multimodal adapters, and verifiable long-context local serving."
+    />
+    <meta name="twitter:image" content="https://desertphantom.org/og-image.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ResearchOrganization",
+        "name": "Desert Phantom Research",
+        "url": "https://desertphantom.org",
+        "email": "ceo@desertphantom.org",
+        "description": "Independent AI research organization building open-license small language models, ultra-edge specialists, native multimodal adapters, and reproducible evaluation tooling for local and single-node hardware.",
+        "sameAs": ["https://github.com/desertphantom-research"],
+        "founder": {
+          "@type": "Person",
+          "name": "Leonidas McMillan",
+          "jobTitle": "Founder & Principal Researcher",
+          "identifier": "https://orcid.org/0009-0007-1036-7219",
+          "sameAs": ["https://orcid.org/0009-0007-1036-7219"]
+        }
+      }
+    </script>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="Desert Phantom Research Home">
+          <svg class="brand-mark" width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="16" height="16" rx="1.5" stroke="currentColor" stroke-width="1.4" />
+            <path d="M10 4.5L15.5 10L10 15.5L4.5 10L10 4.5Z" stroke="var(--accent)" stroke-width="1.4" />
+            <circle cx="10" cy="10" r="1.6" fill="var(--accent)" />
+          </svg>
+          <span class="brand-text">DESERT PHANTOM</span>
+          <span class="brand-sub">RESEARCH</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary sections">
+          <a href="#research" class="nav-link">Research</a>
+          <a href="#tiers" class="nav-link">Tiers</a>
+          <a href="#evaluation" class="nav-link">Evaluation</a>
+          <a href="#open-source" class="nav-link">Open Source</a>
+          <a href="#people" class="nav-link">People</a>
+        </nav>
+
+        <a href="mailto:ceo@desertphantom.org" class="btn-header">
+          <span class="btn-header-full">ceo@desertphantom.org</span>
+          <span class="btn-header-compact">Contact</span>
+        </a>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Split Hero + Interactive 2D Deployment Tier Explorer -->
+      <section id="top" class="hero-band">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">INDEPENDENT AI RESEARCH LAB · DESERTPHANTOM.ORG</p>
+            <h1 class="hero-title">Frontier small models built to run on hardware you own.</h1>
+            <p class="hero-lead">
+              Desert Phantom Research builds open-license small language models, ultra-edge specialists,
+              native multimodal adapters, and ship-exact evaluation tooling engineered for fast,
+              reliable local and single-node serving.
+            </p>
+            <div class="hero-actions">
+              <a href="#research" class="btn-primary">Explore Research Agenda</a>
+              <a
+                href="https://github.com/desertphantom-research"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-secondary"
+              >
+                GitHub Organization
+              </a>
+            </div>
+            <dl class="hero-facts" aria-label="Key organization facts">
+              <div class="fact-item">
+                <dt>Licensing</dt>
+                <dd>Apache&#8209;2.0 · MIT · CC&#8209;BY&#8209;4.0</dd>
+              </div>
+              <div class="fact-item">
+                <dt>Context Target</dt>
+                <dd class="tabular">64K–200K tokens</dd>
+              </div>
+              <div class="fact-item">
+                <dt>Principal ORCID</dt>
+                <dd class="tabular">
+                  <a href="https://orcid.org/0009-0007-1036-7219" target="_blank" rel="noopener noreferrer">
+                    0009-0007-1036-7219
+                  </a>
+                </dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- Interactive 2D Deployment Tier Explorer (Zero WebGL) -->
+          <section id="tiers" class="tier-explorer" aria-labelledby="tier-explorer-heading">
+            <div class="explorer-top">
+              <div>
+                <h2 id="tier-explorer-heading" class="explorer-kicker">DEPLOYMENT TIER EXPLORER</h2>
+                <p class="explorer-sub">Inspect our three local-first hardware envelopes.</p>
+              </div>
+              <span id="tier-index" class="tier-badge tabular">TIER 01 / 03</span>
+            </div>
+
+            <div class="tier-tabs" role="tablist" aria-label="Hardware deployment tiers">
+              <button
+                type="button"
+                role="tab"
+                id="tab-ultra-edge"
+                class="tier-tab active"
+                data-tier="ultra-edge"
+                aria-selected="true"
+                aria-controls="panel-tier"
+              >
+                <span class="tab-title">Ultra-Edge</span>
+                <span class="tab-meta tabular">&lt;50 MB–4 GB</span>
+              </button>
+              <button
+                type="button"
+                role="tab"
+                id="tab-consumer-gpu"
+                class="tier-tab"
+                data-tier="consumer-gpu"
+                aria-selected="false"
+                aria-controls="panel-tier"
+                tabindex="-1"
+              >
+                <span class="tab-title">Consumer GPU</span>
+                <span class="tab-meta tabular">9B–35B</span>
+              </button>
+              <button
+                type="button"
+                role="tab"
+                id="tab-single-node-moe"
+                class="tier-tab"
+                data-tier="single-node-moe"
+                aria-selected="false"
+                aria-controls="panel-tier"
+                tabindex="-1"
+              >
+                <span class="tab-title">Single-Node MoE</span>
+                <span class="tab-meta">Open Flagship</span>
+              </button>
+            </div>
+
+            <div id="panel-tier" class="tier-panel" role="tabpanel" aria-labelledby="tab-ultra-edge" tabindex="0">
+              <p id="tier-headline" class="tier-headline">
+                Sub-millisecond specialists and compact local models
+              </p>
+
+              <!-- 2D Hardware Envelope Meters -->
+              <div class="envelope-meters" aria-label="Relative deployment profile">
+                <div class="meter-row">
+                  <span class="meter-label">Memory Envelope</span>
+                  <div class="meter-track" aria-hidden="true">
+                    <div id="meter-footprint" class="meter-fill" style="width: 18%"></div>
+                  </div>
+                  <span id="meter-footprint-val" class="meter-val tabular">&lt;50 MB – 4 GB</span>
+                </div>
+                <div class="meter-row">
+                  <span class="meter-label">Latency Posture</span>
+                  <div class="meter-track" aria-hidden="true">
+                    <div id="meter-latency" class="meter-fill" style="width: 94%"></div>
+                  </div>
+                  <span id="meter-latency-val" class="meter-val">Sub-ms to interactive</span>
+                </div>
+                <div class="meter-row">
+                  <span class="meter-label">Context Horizon</span>
+                  <div class="meter-track" aria-hidden="true">
+                    <div id="meter-context" class="meter-fill" style="width: 34%"></div>
+                  </div>
+                  <span id="meter-context-val" class="meter-val tabular">Up to 32K</span>
+                </div>
+              </div>
+
+              <dl class="tier-specs">
+                <div class="spec-row">
+                  <dt>Target Hardware</dt>
+                  <dd id="spec-hardware">CPU, Laptop, Mobile &amp; Edge Devices</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Parameter / Memory</dt>
+                  <dd id="spec-envelope" class="tabular">&lt;50 MB specialists · 2B to 4B compact LLMs</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Context Window</dt>
+                  <dd id="spec-context" class="tabular">4K to 32K tokens</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Modalities</dt>
+                  <dd id="spec-modalities">Text, Vision, Audio, Structured I/O</dd>
+                </div>
+                <div class="spec-row">
+                  <dt>Open License</dt>
+                  <dd id="spec-license">Apache-2.0 / MIT</dd>
+                </div>
+              </dl>
+
+              <p id="tier-focus" class="tier-note">
+                Sub-50 MB routing, guardrails, multimodal embeddings, and reliable compact tool use.
+              </p>
+            </div>
+
+            <noscript>
+              <div class="noscript-tiers">
+                <p class="mono-label">All Deployment Tiers (Static Summary)</p>
+                <ul>
+                  <li><strong>Ultra-Edge (&lt;50 MB to 4 GB):</strong> CPU/laptop/edge specialists and 2B–4B compact LLMs, 4K–32K context, Apache-2.0 / MIT.</li>
+                  <li><strong>Consumer GPU (9B to 35B):</strong> Dense, sparse MoE, and looped-layer models for single 24 GB GPUs, 64K–200K context, FP4/INT4 serving, Apache-2.0 / MIT.</li>
+                  <li><strong>Single-Node MoE (Open Flagship):</strong> Memory-tiered offloading and verifiable serving for large open-weight MoE models, 64K–200K context.</li>
+                </ul>
+              </div>
+            </noscript>
+          </section>
+        </div>
+      </section>
+
+      <!-- Section 01: Core Research Tracks (Asymmetric 4/8 Sticky Editorial Band) -->
+      <section id="research" class="band border-top">
+        <div class="container split-4-8">
+          <div class="sticky-col">
+            <p class="section-index tabular">01 · RESEARCH TRACKS</p>
+            <h2 class="section-title">Four connected systems problems.</h2>
+            <p class="section-intro">
+              Frontier coding, scientific reasoning, and multi-turn agentic workloads should not force
+              a trade-off between closed cloud APIs and slow, brittle local models.
+            </p>
+          </div>
+
+          <ol class="track-list">
+            <li class="track-item">
+              <span class="track-num tabular">01</span>
+              <div class="track-body">
+                <h3>Compact Language Models</h3>
+                <p>
+                  High-reasoning dense, sparse Mixture-of-Experts, and looped-layer architectures
+                  spanning 2B to 35B parameters, engineered for reliable multi-turn tool calling and
+                  sustained capability on individual workstations and edge hardware.
+                </p>
+                <span class="track-tag tabular">2B–35B · Ultra-Edge &amp; 24 GB VRAM</span>
+              </div>
+            </li>
+
+            <li class="track-item">
+              <span class="track-num tabular">02</span>
+              <div class="track-body">
+                <h3>Native Multimodal Adapters</h3>
+                <p>
+                  Lightweight visual, acoustic, and cross-modal representations plus structured tool
+                  interfaces built as first-class model capabilities rather than brittle external
+                  wrappers or high-latency pipelines.
+                </p>
+                <span class="track-tag">Text · Vision · Audio · Structured Tool Use</span>
+              </div>
+            </li>
+
+            <li class="track-item">
+              <span class="track-num tabular">03</span>
+              <div class="track-body">
+                <h3>Quantization-Resilient Serving</h3>
+                <p>
+                  Models and serving layouts designed so FP4 and INT4 weights alongside bounded KV
+                  caches preserve reasoning coherence, schema fidelity, and low false-refusal rates
+                  under standard open engines such as vLLM and SGLang.
+                </p>
+                <span class="track-tag tabular">FP4 / INT4 · Bounded KV · vLLM &amp; SGLang</span>
+              </div>
+            </li>
+
+            <li class="track-item">
+              <span class="track-num tabular">04</span>
+              <div class="track-body">
+                <h3>Ship-Exact Long-Context Evaluation</h3>
+                <p>
+                  Sustaining single-stream and multi-stream decode throughput at 64K to 200K token
+                  baselines, verified by measuring the exact cold-loaded package being released on
+                  identical hardware and identical prompts.
+                </p>
+                <span class="track-tag tabular">64K–200K Tokens · Zero Extrapolation</span>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Section 02: Evaluation Without Extrapolation (Surface-1 Full-Width Band) -->
+      <section id="evaluation" class="band band-surface border-top">
+        <div class="container">
+          <div class="band-header">
+            <div>
+              <p class="section-index tabular">02 · EVALUATION STANDARD</p>
+              <h2 class="section-title">We benchmark the exact package we ship.</h2>
+            </div>
+            <p class="band-lead">
+              No extrapolation across precisions, context lengths, or serving stacks. Every release is
+              measured cold-loaded against same-size open peers on identical prompts.
+            </p>
+          </div>
+
+          <ol class="gate-grid">
+            <li class="gate-cell">
+              <span class="gate-num tabular">GATE 01</span>
+              <h3>Cold-Loaded Package</h3>
+              <p>
+                Evaluated at shipping quantization precision and exact serving flags with zero hidden
+                runtime hooks or undocumented post-processing.
+              </p>
+            </li>
+            <li class="gate-cell">
+              <span class="gate-num tabular">GATE 02</span>
+              <h3>Statistical Reporting</h3>
+              <p>
+                Full sample sizes (<em>n</em>), 95% confidence intervals, and paired win/loss counts
+                on identical benchmark items.
+              </p>
+            </li>
+            <li class="gate-cell">
+              <span class="gate-num tabular">GATE 03</span>
+              <h3>Trace Coherence</h3>
+              <p>
+                Deterministic verification catching repetition loops, premature truncation, and
+                reasoning-to-answer contradictions.
+              </p>
+            </li>
+            <li class="gate-cell">
+              <span class="gate-num tabular">GATE 04</span>
+              <h3>Strict Decontamination</h3>
+              <p>
+                Benchmarks isolated from training corpora with open, repeatable harness scripts so
+                external researchers can reproduce every number.
+              </p>
+            </li>
+          </ol>
+
+          <div class="bench-block">
+            <div class="bench-head">
+              <span class="mono-label">ALIGNED PUBLIC BENCHMARK COVERAGE</span>
+              <span class="mono-muted">Reproducible Open Suites</span>
+            </div>
+            <table class="bench-table">
+              <tbody>
+                <tr>
+                  <th scope="row">Coding</th>
+                  <td>HumanEval+, BigCodeBench-Hard, SWE-bench Lite</td>
+                </tr>
+                <tr>
+                  <th scope="row">Science &amp; Math</th>
+                  <td>GPQA-Diamond, MATH-500, AIME</td>
+                </tr>
+                <tr>
+                  <th scope="row">Instruction &amp; Knowledge</th>
+                  <td>IFEval, MMLU-Pro</td>
+                </tr>
+                <tr>
+                  <th scope="row">Agentic &amp; Long-Context</th>
+                  <td>Multi-turn native tool calling and 64K–200K execution suites</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 03: Open Source & Reproducibility (Asymmetric 7/5 Split) -->
+      <section id="open-source" class="band border-top">
+        <div class="container split-7-5">
+          <div class="oss-copy">
+            <p class="section-index tabular">03 · OPEN SOURCE &amp; REPRODUCIBILITY</p>
+            <h2 class="section-title">Permissive artifacts engineered to be verified.</h2>
+            <p class="body-prose">
+              Desert Phantom Research commits to permissive open-commercial licenses across published
+              model weights, evaluation harnesses, serving benchmark scripts, and adapter tooling.
+              Artifacts ship as self-contained, cold-reloadable packages with cryptographic SHA-256
+              checksums, exact serving configurations, and archival technical notes linked to
+              persistent researcher identifiers and DOIs.
+            </p>
+            <div class="oss-actions">
+              <a
+                href="https://github.com/desertphantom-research"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-primary"
+              >
+                Browse github.com/desertphantom-research
+              </a>
+            </div>
+          </div>
+
+          <aside class="artifact-card" aria-label="Open-source release commitments">
+            <p class="mono-label">RELEASE SPECIFICATION</p>
+            <dl class="ledger-list">
+              <div class="ledger-row">
+                <dt>GitHub Org</dt>
+                <dd>
+                  <a
+                    href="https://github.com/desertphantom-research"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    desertphantom-research
+                  </a>
+                </dd>
+              </div>
+              <div class="ledger-row">
+                <dt>Open Weights &amp; Code</dt>
+                <dd>Apache-2.0 / MIT</dd>
+              </div>
+              <div class="ledger-row">
+                <dt>Reports &amp; Metadata</dt>
+                <dd>CC-BY-4.0 · Persistent DOIs</dd>
+              </div>
+              <div class="ledger-row">
+                <dt>Package Integrity</dt>
+                <dd class="tabular">SHA-256 · Cold-Reloadable</dd>
+              </div>
+              <div class="ledger-row">
+                <dt>Serving Targets</dt>
+                <dd>vLLM · SGLang · Local Runtimes</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
+      <!-- Section 04: Organization & Leadership Ledger -->
+      <section id="people" class="band band-surface border-top">
+        <div class="container split-5-7">
+          <div class="people-intro">
+            <p class="section-index tabular">04 · ORGANIZATION &amp; LEADERSHIP</p>
+            <h2 class="section-title">Desert Phantom Research</h2>
+            <p class="body-prose">
+              An independent AI research organization welcoming academic collaborations, open-source
+              maintainer partnerships, and scientific compute grant programs.
+            </p>
+
+            <article class="leader-card">
+              <div class="leader-head">
+                <div>
+                  <h3 class="leader-name">Leonidas McMillan</h3>
+                  <p class="leader-role">Founder &amp; Principal Researcher</p>
+                </div>
+                <a
+                  href="https://orcid.org/0009-0007-1036-7219"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="orcid-badge tabular"
+                >
+                  ORCID 0009-0007-1036-7219
+                </a>
+              </div>
+              <p class="leader-bio">
+                Leading independent research at Desert Phantom on compact language models, native
+                multimodal adapters, quantization-resilient local serving, and reproducible
+                evaluation.
+              </p>
+              <div class="leader-links" id="leader-links">
+                <a href="mailto:ceo@desertphantom.org" class="btn-secondary">ceo@desertphantom.org</a>
+                <a
+                  href="https://github.com/desertphantom-research"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-secondary"
+                >
+                  GitHub
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <aside class="org-ledger" aria-label="Organization verification ledger">
+            <div class="ledger-head">
+              <span class="mono-label">ORGANIZATION LEDGER</span>
+              <span class="mono-muted">Machine-Readable &amp; Verifiable</span>
+            </div>
+            <dl class="ledger-list">
+              <div class="ledger-row">
+                <dt>Organization</dt>
+                <dd>Desert Phantom Research</dd>
+              </div>
+              <div class="ledger-row">
+                <dt>Primary Domain</dt>
+                <dd><a href="https://desertphantom.org">desertphantom.org</a></dd>
+              </div>
+              <div class="ledger-row">
+                <dt>Principal Researcher</dt>
+                <dd>Leonidas McMillan · Founder &amp; Principal Researcher</dd>
+              </div>
+              <div class="ledger-row">
+                <dt>ORCID iD</dt>
+                <dd class="tabular">
+                  <a href="https://orcid.org/0009-0007-1036-7219" target="_blank" rel="noopener noreferrer">
+                    https://orcid.org/0009-0007-1036-7219
+                  </a>
+                </dd>
+              </div>
+              <div class="ledger-row">
+                <dt>GitHub Organization</dt>
+                <dd>
+                  <a
+                    href="https://github.com/desertphantom-research"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    https://github.com/desertphantom-research
+                  </a>
+                </dd>
+              </div>
+              <div class="ledger-row">
+                <dt>Licensing Posture</dt>
+                <dd>Apache-2.0 · MIT · CC-BY-4.0</dd>
+              </div>
+              <div class="ledger-row">
+                <dt>Direct Contact</dt>
+                <dd><a href="mailto:ceo@desertphantom.org">ceo@desertphantom.org</a></dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer border-top">
+      <div class="container footer-inner">
+        <span>&copy; 2026 Desert Phantom Research · desertphantom.org</span>
+        <div class="footer-links">
+          <a href="https://github.com/desertphantom-research" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://orcid.org/0009-0007-1036-7219" target="_blank" rel="noopener noreferrer">ORCID</a>
+          <a href="mailto:ceo@desertphantom.org">ceo@desertphantom.org</a>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
